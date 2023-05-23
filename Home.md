@@ -1,1 +1,1 @@
-Welcome to the project_explorer wiki!
+Welcome to the **SPADE Project Explorer** wiki!
