@@ -1,11 +1,11 @@
-# Home
+# [Home](https://github.com/benhur07b/project_explorer/wiki)
 
-# Installation and Setup
+# [Installation and Setup](https://github.com/benhur07b/project_explorer/wiki/Installation-and-Setup)
 
-# Getting Started
+# [Getting Started](https://github.com/benhur07b/project_explorer/wiki/Getting-Started)
 
-# User Guide
+# [User Guide](https://github.com/benhur07b/project_explorer/wiki/User-Guide)
 
-# Roadmap
+# [Versions and Roadmap](https://github.com/benhur07b/project_explorer/wiki/Versions-and-Roadmap)
 
-# FAQ
+# [FAQ](https://github.com/benhur07b/project_explorer/wiki/FAQ)
